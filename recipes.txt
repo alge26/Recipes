@@ -4,3 +4,12 @@ Romanian Polenta (Mămăligă)
 3. Gradually stir in the cornmeal, reduce heat to low.
 4. Cook for aprox. 20 minutes, stirring occasionally, until thick.
 5. Stir in butter and serve hot with cheese and sour cream.
+1. Get a pan.
+2. Put oil in it.
+3. Add some meat and cook it.
+4. Eat it with polenta
+cat >> recipes.txt <<- EOM
+1. Get a pan.
+2. Put oil in it.
+3. Add some meat and cook it.
+4. Eat it with polenta
